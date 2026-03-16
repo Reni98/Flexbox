@@ -1,0 +1,53 @@
+*{
+    font-size: 32px;
+}
+
+.column-container{
+    background-color: gray;
+    display: flex;
+    flex-direction:column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content:flex-end;
+    /* align-items: last baseline; */
+    height: 500px;
+}
+
+.row-container{
+    background-color:chocolate;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    /* align-items: last baseline; */
+    height: 500px;
+    gap: 20px 40px;
+    text-align: center;
+}
+
+.egy{
+    background-color: aqua;
+    align-self: flex-start;
+}
+
+.ketto{
+    background-color: blue;
+    align-self: flex-start;
+    
+}
+.harom{
+    background-color: burlywood;
+    align-self: flex-start;
+
+}
+
+.negy{
+    background-color: coral;
+    align-self: flex-end;
+}
+
+.column-container div, .row-container div{
+    width: 400px;
+    /* height: 100px; */
+    height: 200px;
+}
